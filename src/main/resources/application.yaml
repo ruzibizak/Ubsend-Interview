@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: UbsendInterview
+  mongodb:
+    uri: mongodb://localhost:27017/
